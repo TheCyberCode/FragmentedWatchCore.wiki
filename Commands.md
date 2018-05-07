@@ -14,5 +14,8 @@
 * Sends a broadcast to whole server. 
 
 
+`/fwreload`
+* Reloads config so you don't need to restart to make changes. 
+
 
 ***
